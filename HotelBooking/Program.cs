@@ -126,6 +126,7 @@ namespace htel
                 string charge = "$" + b.Cost.ToString("F2");
                 Console.WriteLine($"{b.Name,-20}{b.Nights,-10}{service,-15}{charge,10}");
             }
+Console.WriteLine($"Number of bookings: {bookings.Count}");
         }
 
         // CHANGE 4: LINQ finds the highest and lowest spender
