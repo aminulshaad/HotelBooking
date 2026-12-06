@@ -29,8 +29,10 @@ namespace htel
 
         static void Main(string[] args)
         {
-            Console.WriteLine("\t\t\tWelcome to Sydney Hotel");
+            Console.WriteLine("\t\t\tWelcome to Sydney Hotel Booking System");
 
+        
+        
             // CHANGE 3: a List grows as needed, so there is no 20-customer limit
             List<Booking> bookings = new List<Booking>();
             while (true)
